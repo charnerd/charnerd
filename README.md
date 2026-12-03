@@ -5,7 +5,7 @@
 
 🎬 **Film Sequel Success Model** — Python / scikit-learn · [Repo](https://github.com/charnerd/Film-Sequel-Success-ML-Model)
 
-🩺 **Skin Lesion Classification** — Python / CNN · [Repo](https://github.com/charnerd/Skin-Lesion-Classification-Model)
+🩺 **Skin Lesion Classification Model** — Python / CNN · [Repo](https://github.com/charnerd/Skin-Lesion-Classification-Model)
 
 ## ⚡ Currently
 - 🔭 Learning NLP and Computer Vision
