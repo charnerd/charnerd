@@ -1,5 +1,5 @@
 ## 🚀 Projects
-💕 **Like Like = Love** — C# / Unity 2D · [Download](https://github.com/charnerd/ITILLY/releases) · [Repo](https://github.com/charnerd/ITILLY)
+💕 **Like Like = Love** — C# / Unity 2D · [Download](https://github.com/charnerd/ITILLY/releases/tag/v1.0) · [Repo](https://github.com/charnerd/ITILLY)
 
 🎮 **Aquatics on Land: Hydra-Deficient** — C# / Unity · [Play it](https://charnerd.itch.io/aquatics-on-land-hydra-deficient) · [Repo](https://github.com/charnerd/AOL-HD)
 
